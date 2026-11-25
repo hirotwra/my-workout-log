@@ -3,9 +3,10 @@ const ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './icon-192.png',
-  './icon-512.png',
-  './apple-touch-icon.png'
+  './icons/icon-192.png',
+  './icons/icon-512.png',
+  './icons/apple-touch-icon.png',
+  './vendor/dexie.mjs'
 ];
 
 // インストール時: 必要なファイルをまとめてキャッシュ
