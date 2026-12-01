@@ -6,5 +6,9 @@
   "description": "個人用トレーニングログ(PWA)。テスト用の依存だけをここで管理する",
   "scripts": {
     "test": "node --test tests/db.test.mjs tests/session.test.mjs tests/ui.smoke.test.mjs tests/assets.test.mjs"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "^6.2.8",
+    "jsdom": "^26.0.0"
   }
 }

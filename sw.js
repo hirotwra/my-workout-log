@@ -6,6 +6,9 @@ const ASSETS = [
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/apple-touch-icon.png',
+  './js/util.js',
+  './js/db.js',
+  './js/session.js',
   './vendor/dexie.mjs'
 ];
 
