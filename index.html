@@ -3,17 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>My Log</title>
+  <title>Trainlog</title>
+  <meta name="description" content="個人用のトレーニング記録">
   <link rel="manifest" href="./manifest.json">
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
-  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/png" href="./icons/icon-192.png">
+  <meta name="theme-color" content="#f3f5f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e141b" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Trainlog">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-  <h1>Hello PWA</h1>
-  <script>
-    if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('./sw.js');
-    }
-  </script>
+  <header class="app-header">
+    <h1 id="screen-title">記録</h1>
+  </header>
+
+  <main id="screen"></main>
+
+  <nav class="tabbar" aria-label="メイン">
+    <button type="button" data-screen="workout" aria-current="page">記録</button>
+    <button type="button" data-screen="history">履歴</button>
+    <button type="button" data-screen="exercises">種目</button>
+    <button type="button" data-screen="templates">テンプレート</button>
+  </nav>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
 </body>
 </html>

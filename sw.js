@@ -1,15 +1,29 @@
+// sw.js
+// アプリ本体(HTML/CSS/JS)をキャッシュして、オフラインでも起動できるようにする。
+// cache-first なので、ファイルを更新したら CACHE の番号を上げること。
+// 上げないと、端末には古い内容が表示され続ける。
+
 const CACHE = 'mylog-v1';
+
 const ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/apple-touch-icon.png',
-  './js/util.js',
+  './css/style.css',
+  './js/app.js',
   './js/db.js',
   './js/session.js',
-  './vendor/dexie.mjs'
+  './js/util.js',
+  './js/ui/dialog.js',
+  './js/ui/stepper.js',
+  './js/ui/workout.js',
+  './js/ui/history.js',
+  './js/ui/exercises.js',
+  './js/ui/templates.js',
+  './vendor/dexie.mjs',
+  './icons/icon-192.png',
+  './icons/icon-512.png',
+  './icons/apple-touch-icon.png'
 ];
 
 // インストール時: 必要なファイルをまとめてキャッシュ
